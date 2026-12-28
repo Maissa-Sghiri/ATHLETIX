@@ -1,0 +1,485 @@
+
+/* Style général du site */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: white;
+}
+
+/* Barre de navigation */
+header {
+    background-color: #000000;
+    padding: 20px 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo ATHLETIX */
+.logo {
+    color: #c6fa32;
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+    text-decoration: none;
+}
+
+/* Liste du menu */
+nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Liens du menu */
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Effet au passage de la souris */
+nav ul li a:hover {
+    color: #c6fa32;
+}
+nav ul li {
+    margin-left: 25px;
+}
+/* Section principale */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+
+    background-image: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.8),
+    rgba(0, 0, 0, 0.1)
+), url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* Contenu de la section */
+.hero-content {
+    max-width: 450px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+/* Sous-titre */
+.hero h2 {
+    color: #c6fa32;
+    font-size: 24px;
+}
+
+/* Description */
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+/* Bouton Rejoignez-nous */
+.btn {
+    display: inline-block;
+    background-color: #c6fa32;
+    color: black;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* Effet sur le bouton */
+.btn:hover {
+    background-color: white;
+}
+
+/* Section des avantages */
+.avantages {
+    padding: 60px 30px;
+    text-align: center;
+    background-color: #121212;
+}
+
+.avantages h2 {
+    font-size: 32px;
+    color: #c6fa32;
+    margin-bottom: 40px;
+}
+
+.avantages-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.avantage {
+    background-color: #222222;
+    padding: 25px;
+    margin: 10px;
+    width: 250px;
+    border-radius: 10px;
+    border-bottom: 3px solid #c6fa32;
+}
+
+.avantage h3 {
+    color: #c6fa32;
+}
+
+.avantage p {
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+.avantage:hover {
+    background-color: #303030;
+}
+
+/* Pied de page */
+footer {
+    background-color: #080808;
+    padding: 40px 30px 15px;
+    border-top: 3px solid #c6fa32;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.footer-section {
+    width: 28%;
+    margin: 10px 1%;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+.footer-section h2 {
+    color: #c6fa32;
+    font-style: italic;
+}
+
+.footer-section h3 {
+    color: white;
+}
+
+.footer-section p {
+    color: #cccccc;
+}
+
+.footer-section a {
+    display: block;
+    color: #cccccc;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.footer-section a:hover {
+    color: #c6fa32;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #333333;
+    padding-top: 15px;
+    margin-top: 20px;
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+/* Page Activités */
+.activites {
+    padding: 60px 30px;
+    text-align: center;
+    background-color: #121212;
+}
+
+.activites h1 {
+    color: #c6fa32;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.intro {
+    color: #cccccc;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+/* Conteneur des cartes */
+.activites-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Carte sportive */
+.activite {
+    background-color: #222222;
+    width: 300px;
+    margin: 15px;
+    border-radius: 10px;
+    overflow: hidden;
+    border-bottom: 3px solid #c6fa32;
+    transition: transform 0.3s;
+}
+
+/* Images des activités */
+.activite img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Titres des cartes */
+.activite h2 {
+    color: #c6fa32;
+    font-size: 24px;
+}
+
+/* Description */
+.activite p {
+    color: #cccccc;
+    padding: 0 20px 20px;
+    line-height: 1.6;
+}
+
+/* Animation des cartes */
+.activite:hover {
+    transform: translateY(-8px);
+    background-color: #303030;
+}
+
+/* Page Coachs */
+.coachs {
+    padding: 60px 30px;
+    text-align: center;
+    background-color: #121212;
+}
+
+.coachs h1 {
+    color: #c6fa32;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+/* Conteneur des coachs */
+.coachs-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Carte du coach */
+.coach {
+    background-color: #222222;
+    width: 300px;
+    margin: 15px;
+    border-radius: 10px;
+    overflow: hidden;
+    border-bottom: 3px solid #c6fa32;
+    transition: transform 0.3s;
+}
+
+/* Photo du coach */
+.coach img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Nom du coach */
+.coach h2 {
+    color: #c6fa32;
+    font-size: 24px;
+}
+
+/* Specialite */
+.coach h3 {
+    color: white;
+    font-size: 18px;
+}
+
+/* Experience */
+.coach p {
+    color: #cccccc;
+    padding-bottom: 20px;
+}
+
+/* Animation */
+.coach:hover {
+    transform: translateY(-8px);
+    background-color: #303030;
+}
+
+/* Page Abonnements */
+.abonnements {
+    padding: 60px 30px;
+    text-align: center;
+    background-color: #121212;
+}
+
+.abonnements h1 {
+    color: #c6fa32;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+/* Conteneur des offres */
+.abonnements-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: stretch;
+}
+
+/* Carte abonnement */
+.offre {
+    background-color: #222222;
+    width: 280px;
+    padding: 30px 20px;
+    margin: 15px;
+    border-radius: 12px;
+    border: 2px solid #333333;
+    position: relative;
+    display: block;
+    transition: transform 0.3s;
+}
+
+.offre h2 {
+    color: #c6fa32;
+    font-size: 28px;
+}
+
+.offre h3 {
+    color: white;
+    font-size: 30px;
+}
+
+/* Liste des avantages */
+.offre ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+    min-height: 190px;
+}
+
+.offre li {
+    color: #cccccc;
+    padding: 12px 0;
+    border-bottom: 1px solid #444444;
+}
+
+.offre li::before {
+    content: "✓ ";
+    color: #c6fa32;
+}
+
+/* Offre Premium */
+.premium {
+    border: 2px solid #c6fa32;
+}
+
+/* Etiquette populaire */
+.populaire {
+    background-color: #c6fa32;
+    color: black;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 20px;
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+}
+
+/* Animation */
+.offre:hover {
+    transform: translateY(-8px);
+    border-color: #c6fa32;
+}
+.offre .btn {
+    display: block;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.offre.premium {
+    border: 2px solid #c6fa32;
+}
+
+/* Page Galerie */
+.galerie {
+    padding: 60px 30px;
+    text-align: center;
+    background-color: #121212;
+}
+
+.galerie h1 {
+    color: #c6fa32;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+/* Conteneur des photos */
+.galerie-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Carte photo */
+.photo {
+    width: 300px;
+    margin: 15px;
+    background-color: #222222;
+    border-radius: 10px;
+    overflow: hidden;
+    border-bottom: 3px solid #c6fa32;
+    transition: transform 0.3s;
+}
+
+/* Images */
+.photo img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+/* Titre */
+.photo h3 {
+    color: #c6fa32;
+    font-size: 20px;
+    padding: 10px;
+}
+
+/* Animation */
+.photo:hover {
+    transform: translateY(-5px);
+}
+
+.photo:hover img {
+    transform: scale(1.05);
+}
